@@ -30,16 +30,16 @@
   Internet - Verify with SHA256 and MD5</a></h3></li>
   <li><h3><a href="#pgp_win"      title="How to verify with PGP/ASC and KEYS signatures on Windows">
   Windows - Verify with PGP and KEYS</a></h3></li>
-  <li><h3><a href="#hash_win"     title="How to verify with SHA256 and MD5 hash values on Windows">
-  Windows - Verify with SHA256 and MD5</a></h3></li>
+  <li><h3><a href="#hash_win"     title="How to verify with SHA512 / SHA256 and MD5 hash values on Windows">
+  Windows - Verify with SHA512 / SHA256 and MD5</a></h3></li>
   <li><h3><a href="#pgp_linux"    title="How to verify with PGP/ASC and KEYS signatures on Linux">
   Linux - Verify with PGP and KEYS</a></h3></li>
   <li><h3><a href="#hash_linux"   title="How to verify with SHA512 / SHA256 and MD5 hash values on Linux">
   Linux - Verify with SHA512 / SHA256 and MD5</a></h3></li>
   <li><h3><a href="#pgp_mac"      title="How to verify with PGP/ASC and KEYS signatures on macOS">
   macOS - Verify with PGP and KEYS</a></h3></li>
-  <li><h3><a href="#hash_mac"     title="How to verify with SHA256 and MD5 hash values on macOS">
-  macOS - Verify with SHA26 and MD5</a></h3></li>
+  <li><h3><a href="#hash_mac"     title="How to verify with SHA512 / SHA256 and MD5 hash values on macOS">
+  macOS - Verify with SHA512 / SHA256 and MD5</a></h3></li>
   <li><h3><a href="#no_match"     title="What to do when the values do not match?">
   What to do when the values do not match?</a></h3></li>
   <li><h3><a href="#notes"        title="Please read the important notes before downloading and using Apache OpenOffice">
@@ -75,7 +75,7 @@ SHA512 / SHA256 hash, or (for older releases) the MD5 hash.</p>
   <li><a href="https://md5file.com/calculator" title="File Hash Online Calculator WASM">File Hash Online Calculator WASM</a></li>
   <li>&nbsp;</li>
   <ul>
-    <li>Just drag &amp drop the respective file to the drop zone.</li>
+    <li>Just drag &amp; drop the respective file to the drop zone.</li>
     <li>Or click into the drop zone to select the file via the file open dialog.</li>
     <li>Then the hash calculation is starting automatically.</li>
     <li>Finally, compare the computed SHA256 or SHA512 hash value yourself with the one from the
@@ -88,7 +88,7 @@ SHA512 / SHA256 hash, or (for older releases) the MD5 hash.</p>
     <li>Choose [SHA-256] or [SHA-512] as checksum type.</li>
     <li>Insert the checksum into the field "Expected Hash (optional)" you got from the
     <a href="index.html" title="Download checksum files for the downloaded file">download webpage</a>.</li>
-    <li>Then drag &amp drop the respective file to the drop zone.</li>
+    <li>Then drag &amp; drop the respective file to the drop zone.</li>
     <li>Or click into the drop zone to select the file via the file open dialog.</li>
     <li>Finally the hash calculation is starting automatically.</li>
     <li>The result is shown in green or red below the field "Computed Hash".</li>
@@ -132,11 +132,25 @@ SHA512 / SHA256 hash, or (for older releases) the MD5 hash.</p>
 </ul>
 <br />
 
-<p id="hash_win"><b>How to verify SHA256 / MD5 hash values</b></p>
+<p id="hash_win"><b>How to verify SHA512 / SHA256 / MD5 hash values</b></p>
 <br />
 
 <ul>
-  <li>There are several tools available like
+  <li>Windows includes built-in command-line tools so you do not need to install third-party software.</li>
+  <li>&nbsp;</li>
+  <li>Open PowerShell (or Command Prompt) and change to the directory with the downloaded AOO file:</li>
+  <li><pre>cd &lt;path_to_AOO_file&gt;</pre></li>
+  <li>In PowerShell, run:</li>
+  <li><pre>Get-FileHash &lt;AOO file&gt;.exe -Algorithm SHA512</pre></li>
+  <li>or</li>
+  <li><pre>Get-FileHash &lt;AOO file&gt;.exe -Algorithm SHA256</pre></li>
+  <li>In Command Prompt (<code>cmd.exe</code>), you can also use <code>certutil</code>:</li>
+  <li><pre>certutil -hashfile &lt;AOO file&gt;.exe SHA512</pre></li>
+  <li>or</li>
+  <li><pre>certutil -hashfile &lt;AOO file&gt;.exe SHA256</pre></li>
+  <li>Compare the printed hash value with the value in the downloaded <code>.sha512</code> or <code>.sha256</code> file.</li>
+  <li>&nbsp;</li>
+  <li>If you prefer a graphical interface, there are also several third-party tools available like
   <a href="https://implbits.com/hashtab" title="HashTab (by Implbits.com)">"HashTab"</a>,
   <a href="http://www.pc-tools.net/win32/md5sums/" title="MD5sums (by PC-Tools.Net)">"MD5sums"</a>,
   <a href="https://www.slavasoft.com/fsum/" title="FSUM (by SlavaSoft.com)">"FSUM"</a>,
@@ -230,23 +244,24 @@ SHA512 / SHA256 hash, or (for older releases) the MD5 hash.</p>
 </ul>
 <br />
 
-<p id="hash_mac"><b>How to verify SHA256 / MD5 hash values</b></p>
+<p id="hash_mac"><b>How to verify SHA512 / SHA256 / MD5 hash values</b></p>
 <br />
 
 <ul>
-  <li>The instructions to compare SHA256 and MD5 hash values are very similar. Therefore both are mentioned together.</li>
+  <li>The instructions to compare SHA512 / SHA256 and MD5 hash values are very similar. Therefore they are mentioned together.</li>
   <li>&nbsp;</li>
   <li>Open a terminal (usually from here: "/Applications/Utilities").</li>
   <li>Type in the following commands:</li>
   <li>&nbsp;</li>
-  <li><pre>cd &lt;path_to_AOO_and_SHA256/MD5_files&gt;</pre></li>
+  <li><pre>cd &lt;path_to_AOO_and_SHA512/SHA256/MD5_files&gt;</pre></li>
+  <li><pre>shasum -a 512 -c &lt;AOO file&gt;.dmg.sha512</pre></li>
+  <li>or</li>
+  <li><pre>shasum -a 256 -c &lt;AOO file&gt;.dmg.sha256</pre></li>
+  <li>or (for older releases using MD5):</li>
   <li><pre>openssl dgst -md5 &lt;AOO file&gt;.dmg</pre></li>
   <li><pre>cat &lt;MD5 file&gt;.md5</pre></li>
-  <li>or</li>
-  <li><pre>openssl dgst -sha256 &lt;AOO file&gt;.dmg</pre></li>
-  <li><pre>cat &lt;SHA256 file&gt;.sha256</pre></li>
   <li>&nbsp;</li>
-  <li>Now compare the hash generated by OpenSSL with the value in the file.</li>
+  <li>With <code>shasum -c</code>, a matching hash prints "&lt;AOO file&gt;.dmg: OK". For OpenSSL, compare the printed hash with the value in the file.</li>
   <li>If they do not match, please see the <a href="#no_match" title="What to do when the values do not match?">
   section below</a>.</li>
 </ul>
