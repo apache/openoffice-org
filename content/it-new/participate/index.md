@@ -13,7 +13,7 @@ OpenOffice is currently looking for people with the following:
   - Do you like contributing to open source projects?
 
 Come and join us in helping OpenOffice to thrive. Subscribe to the
-[recruitment mailing list](http://openoffice.apache.org/mailing-lists.html#recruitment-mailing-list-public)
+[volunteer mailing list](http://openoffice.apache.org/mailing-lists.html#volunteer-mailing-list-public)
 and introduce yourself. We'll help you get started.
 
 
@@ -73,7 +73,7 @@ years as an independent project, combined with our experience at Apache.
 
 If you are familiar with Apache-style open source development then you might just jump
 in. Subscribe to the
-[recruitment mailing list](http://openoffice.apache.org/mailing-lists.html#recruitment-mailing-list-public)
+[volunteer mailing list](http://openoffice.apache.org/mailing-lists.html#volunteer-mailing-list-public)
 and introduce yourself. We'll help you get started.
 
 If, however, you are new to Apache, or want a more methodical approach to getting started, 
