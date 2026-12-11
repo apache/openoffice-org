@@ -23,7 +23,7 @@ l10n.dl_headline_text				= "Apache OpenOffice Download";
 // Download: Strings in the green box (used in "index.html").
 l10n.dl_green_box_headline_text			= "Ladda ner Apache OpenOffice";
 l10n.dl_green_box_headline_title		= "Ladda ner Apache OpenOffice till ditt favoritoperativsystem, språk och version";
-l10n.dl_green_box_subtext1_text			= "Hosted av Sourceforge.net - En berodd webbplats";
+l10n.dl_green_box_subtext1_text			= "Hosted av Sourceforge.net - En betrodd webbplats";
 l10n.dl_green_box_subtext1_title		= "Apache OpenOffice binära filer är hostade av Sourceforge.net - En pålitlig webbplats";
 l10n.dl_green_box_subtext2_text			= "Välj ditt favoritoperativsystem, språk och version";
 l10n.dl_green_box_subtext2_title		= "Välj ditt favoritoperativsystem, språk och version";
