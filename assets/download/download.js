@@ -995,7 +995,7 @@ DL.getLinkSelection = function() {
 		/*
 		if( ( DL.VERSION_SEL === "4.1.17" || DL.VERSION_SEL === "4.1.16" || DL.VERSION_SEL === "4.1.15" || DL.VERSION_SEL === "4.1.14" || DL.VERSION_SEL === "4.1.13" || DL.VERSION_SEL === "4.1.12" || DL.VERSION_SEL === "4.1.11" || DL.VERSION_SEL === "4.1.10" || DL.VERSION_SEL === "4.1.9" || DL.VERSION_SEL === "4.1.8" || DL.VERSION_SEL === "4.1.7" || DL.VERSION_SEL === "4.1.6" || DL.VERSION_SEL === "4.2.0" ) ) {
 		*/
-		if ( DL.VERSION_SEL_TOO_OLD_FOR_MACOSX.includes( DL.VERSION_SEL ) ) {
+		if ( DL.VERSION_SEL_TOO_OLD_FOR_MD5.includes( DL.VERSION_SEL ) ) {
 
 			// If version is '4.1.6' (or newer), do not show any MD5 checksum file links.
 			document.getElementById( "space4"	    ).innerHTML	= "";
