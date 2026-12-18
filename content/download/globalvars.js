@@ -114,6 +114,15 @@ DL.SEL_VER			= [	"4.1.17",	"4.1.17",
 					"4.0.0",	"4.0.0",
 					"3.4.1",	"3.4.1" ];
 
+// List of all versions that are too old for 'Mac OS X <= 10.6' (Snow Leopard).
+DL.VERSION_SEL_TOO_OLD_FOR_MACOSX = [	"4.1.0", "4.1.1", "4.1.2", "4.1.3", "4.1.4", "4.1.5", "4.1.6", "4.1.7", "4.1.8",
+					"4.1.9", "4.1.10", "4.1.11", "4.1.12", "4.1.13", "4.1.14", "4.1.15", "4.1.16",
+					"4.1.17" ];
+
+// New Apache release policy since March 2018: Do not provide any MD5 checksums anymore as it is understood as too insecure.
+DL.VERSION_SEL_TOO_OLD_FOR_MD5	= [	"4.1.6", "4.1.7", "4.1.8", "4.1.9", "4.1.10", "4.1.11", "4.1.12", "4.1.13", "4.1.14",
+					"4.1.15", "4.1.16","4.1.17" ];
+
 // Base URLs to the Sourceforge and Apache mirror server.
 DL.SF					= "https://sourceforge.net/projects/openofficeorg.mirror/files/";
 DL.ASF					= "https://www.apache.org/dyn/aoo-closer.cgi/openoffice/";
